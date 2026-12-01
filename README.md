@@ -143,3 +143,11 @@ flutter test test/venue_app_test.dart
 
 ## 📄 License
 MIT License. Created by [Muhamad Zulfa Assyfa](https://github.com/mzulfaas).
+
+---
+
+## 📦 Commercial Bundle & Book
+
+* **Ready-to-Deploy Commercial Package:** [EventCommerceKit ($49 Commercial Bundle)](https://mzulfaas.gumroad.com/l/tnxxnh)
+* **Book on Amazon Kindle:** [Production Web Scraping & Resilient Data Pipelines ($9.99)](https://www.amazon.com/dp/B0HSQJFPGZ)
+* **More Tools & Datasets:** [mzulfaas.gumroad.com](https://mzulfaas.gumroad.com)
